@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game</title>
+</head>
+<body>
+    <h1>Rock Paper Scissor Game</h1>
+    <!--rock button-->
+    <button onclick=" let random=Math.random()*10;
+    random=Math.round(random);
+    let computermove='';
+   
+   
+if(random>=0 && random<=3){
+     computermove='Rock';
+   }
+else if(random>3 && random<=6){
+     computermove='Paper';
+   }
+else if(random>6 && random<=10){
+     computermove='Scissor';
+   }
+let result=''
+if(computermove==='Rock'){
+    result='Tie'
+
+}
+else if(computermove==='Paper'){
+    result='Lose'
+}
+else if(computermove==='Scissor'){
+    result='Win'
+}
+  alert(`You Picked Rock. Computer Picked ${computermove}.You ${result}.`)" 
+   >Rock</button>
+
+
+   <!--paper button-->
+    <button onclick=" let random=Math.random()*10;
+    random=Math.round(random);
+    let computermove='';
+   
+   
+if(random>=0 && random<=3){
+     computermove='Rock';
+   }
+else if(random>3 && random<=6){
+     computermove='Paper';
+   }
+else if(random>6 && random<=10){
+     computermove='Scissor';
+   }
+   let result=''
+if(computermove==='Rock'){
+    result='Win'
+
+}
+else if(computermove==='Paper'){
+    result='Tie'
+}
+else if(computermove==='Scissor'){
+    result='Lose'
+}
+  alert(`You Picked Paper. Computer Picked ${computermove}.You ${result}.`)">Paper</button>
+
+
+    <!--scissor button-->
+    <button onclick=" let random=Math.random()*10;
+    random=Math.round(random);
+    let computermove='';
+   
+   
+if(random>=0 && random<=3){
+     computermove='Rock';
+   }
+else if(random>3 && random<=6){
+     computermove='Paper';
+   }
+else if(random>6 && random<=10){
+     computermove='Scissor';
+   }
+   let result=''
+if(computermove==='Rock'){
+    result='Lose'
+
+}
+else if(computermove==='Paper'){
+    result='Win'
+}
+else if(computermove==='Scissor'){
+    result='Tie'
+}
+  alert(`You Picked Scissor. Computer Picked ${computermove}.You ${result}.`)">Scissor</button>
+</body>
+</html>
